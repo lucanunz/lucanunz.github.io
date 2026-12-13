@@ -1,0 +1,180 @@
+---
+layout: null
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Luca Nunziante</title>
+  <meta name="description" content="Luca Nunziante, robot learning researcher at Araya Inc. in Tokyo. News, publications, and robot manipulation demos.">
+  <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+<main class="page">
+<header class="bio">
+  <div class="bio-text">
+    <h1 class="name">Luca Nunziante</h1>
+    <p>I am a robot learning researcher at <a href="https://www.araya.org/en/">Araya Inc.</a> in Tokyo, Japan. I work on vision-language-action models and imitation and reinforcement learning for robot manipulation.</p>
+    <p>Previously, I was a visiting research student at <a href="https://www.tohoku.ac.jp/en/">Tohoku University</a>, working on compliant control and model predictive control for robotic assembly in space applications. I received my MSc in Artificial Intelligence and Robotics from <a href="https://www.uniroma1.it/en">Sapienza University of Rome</a> with the highest grade.</p>
+    <p class="bio-links"><a href="mailto:luca.nunziante1999@gmail.com">Email</a> &nbsp;/&nbsp; <a href="data/cv.pdf">CV</a> &nbsp;/&nbsp; <a href="https://scholar.google.com/citations?user=0XjgMocAAAAJ">Scholar</a> &nbsp;/&nbsp; <a href="https://github.com/lucanunz">GitHub</a> &nbsp;/&nbsp; <a href="https://www.linkedin.com/in/luca-nunziante/">LinkedIn</a> &nbsp;/&nbsp; <a href="https://x.com/lucanunz">X</a></p>
+  </div>
+  <div class="bio-photo">
+    <img src="images/luca.jpg" alt="Luca Nunziante">
+  </div>
+</header>
+<section id="news" class="section-header" aria-labelledby="news-heading">
+  <h2 id="news-heading">News</h2>
+  {% assign announcements = site.news | sort: "date" | reverse %}
+  <ol class="news-list">
+    {% for item in announcements limit:5 %}
+      {% include news-item.html item=item %}
+    {% endfor %}
+  </ol>
+  {% if announcements.size > 5 %}
+  <details>
+    <summary>Older news</summary>
+    <ol class="news-list" start="6">
+      {% for item in announcements offset:5 %}
+        {% include news-item.html item=item %}
+      {% endfor %}
+    </ol>
+  </details>
+  {% endif %}
+</section>
+<section id="publications" aria-labelledby="research-heading">
+  <div class="section-header">
+    <div class="research-heading">
+      <h2 id="research-heading">Publications</h2>
+      <label class="loop-switch">
+        Loop videos
+        <input id="preview-toggle" type="checkbox" role="switch" checked>
+      </label>
+    </div>
+  </div>
+  <div class="papers">
+    <article class="paper highlighted">
+      <div class="paper-media">
+        <video width="160" height="160" autoplay muted loop playsinline
+               aria-label="Robot manipulating a spoon and drawer" poster="images/previews/flow.jpg"
+               src="images/previews/flow.webm"></video>
+      </div>
+      <div class="paper-info">
+        <a href="https://onestepflow.github.io/"><strong>When One Step Is Enough: An Empirical Study of Euler Integration in Flow-Matching Policies</strong></a><br>
+        Shivakanth Sujit†, <strong>Luca Nunziante†</strong>, Rousslan Fernand Julien Dossa, Kai Arulkumaran<br>
+        <em>Conference on Robot Learning</em>, 2026<br>
+        <a href="https://onestepflow.github.io/">project page</a>
+      </div>
+    </article>
+    <article class="paper">
+      <div class="paper-media">
+        <video width="160" height="160" autoplay muted loop playsinline
+               aria-label="Brain-controlled robot opening the oven, placing a plate inside, and closing the door" poster="images/previews/ar.jpg"
+               src="images/previews/ar.webm"></video>
+      </div>
+      <div class="paper-info">
+        <a href="https://ar-bri-manip.github.io/"><strong>An Augmented Reality Brain-Robot Interface for Generalist Robot Arm Manipulation</strong></a><br>
+        Shangkai Zhang, Rousslan Fernand Julien Dossa, <strong>Luca Nunziante</strong>, Marina Di Vincenzo, Kai Arulkumaran<br>
+        <em>IEEE RO-MAN</em>, 2026<br>
+        <a href="https://ar-bri-manip.github.io/">project page</a>
+      </div>
+    </article>
+    <article class="paper">
+      <div class="paper-media">
+        <video width="160" height="160" autoplay muted loop playsinline
+               aria-label="Assisted teleoperation with directional arrows in the robot navigation view" poster="images/previews/coop.jpg"
+               src="images/previews/coop.webm"></video>
+      </div>
+      <div class="paper-info">
+        <a href="https://coopopen.github.io/"><strong>Levels of shared autonomy in brain-robot interfaces: enabling multi-robot multi-human collaboration for activities of daily living</strong></a><br>
+        Hannah Douglas†, Marina Di Vincenzo†, Rousslan Fernand Julien Dossa†, <strong>Luca Nunziante†</strong>, Shivakanth Sujit†, Kai Arulkumaran<br>
+        <em>Frontiers in Human Neuroscience</em>, 2025<br>
+        <a href="https://coopopen.github.io/">project page</a>
+      </div>
+    </article>
+    <article class="paper">
+      <div class="paper-media">
+        <video width="160" height="160" autoplay muted loop playsinline
+               aria-label="Two robot arms lifting solar panels" poster="images/previews/solar.jpg"
+               src="images/previews/solar.webm"></video>
+      </div>
+      <div class="paper-info">
+        <strong>Assembling solar panels by dual robot arms towards full autonomous lunar base construction</strong><br>
+        <strong>Luca Nunziante</strong>, Kentaro Uno, Gustavo H Diaz, Shreya Santra, Alessandro De Luca, Kazuya Yoshida<br>
+        <em>IEEE/SICE SII</em>, 2025<br>
+        <a class="video-link" href="https://www.youtube.com/watch?v=ZQTdP5nwqpQ">video</a>
+      </div>
+    </article>
+    <article class="paper">
+      <div class="paper-media">
+        <a href="https://arxiv.org/abs/2507.13602">
+          <img src="images/previews/gello.jpg" alt="GELLO teleoperation setup (paper)">
+        </a>
+      </div>
+      <div class="paper-info">
+        <strong>Improving low-cost teleoperation: Augmenting gello with force</strong><br>
+        Shivakanth Sujit†, <strong>Luca Nunziante†</strong>, Dan Ogawa Lillrank, Rousslan Fernand Julien Dossa, Kai Arulkumaran<br>
+        <em>IEEE/SICE SII</em>, 2025
+      </div>
+    </article>
+    <article class="paper">
+      <div class="paper-media">
+        <video width="160" height="160" autoplay muted loop playsinline
+               aria-label="Robot collision detection simulation" poster="images/previews/collision.jpg"
+               src="images/previews/collision.webm"></video>
+      </div>
+      <div class="paper-info">
+        <strong>Energy-based Residual for Collision Detection Using a Velocity Observer</strong><br>
+        G. Gravina†, <strong>Luca Nunziante†</strong>, A. De Luca<br>
+        <em>I-RIM</em>, 2024<br>
+        <a class="video-link" href="https://www.youtube.com/watch?v=v73nNGPyUYQ">video</a>
+      </div>
+    </article>
+  </div>
+  <p class="section-header">† Equal contribution.</p>
+</section>
+<footer class="site-footer">Design based on <a href="https://jonbarron.info/">Jon Barron's website</a>.</footer>
+</main>
+<dialog id="player" aria-label="Paper video">
+  <form method="dialog"><button>Close</button></form>
+  <iframe title="Paper video" allow="autoplay; fullscreen"></iframe>
+</dialog>
+<script>
+  const previewToggle = document.querySelector('#preview-toggle');
+  const previews = document.querySelectorAll('.paper-media video');
+
+  function updatePreviews() {
+    const playing = previewToggle.checked;
+    for (const video of previews) {
+      video.autoplay = playing;
+      if (playing) {
+        video.play().catch(() => {
+          if ([...previews].every(clip => clip.paused)) {
+            previewToggle.checked = false;
+          }
+        });
+      } else {
+        video.pause();
+      }
+    }
+  }
+
+  previewToggle.checked = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+  updatePreviews();
+  previewToggle.addEventListener('change', updatePreviews);
+
+  const player = document.querySelector('#player');
+  const frame = player.querySelector('iframe');
+  for (const link of document.querySelectorAll('.video-link')) {
+    link.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      const id = new URL(link.href).searchParams.get('v');
+      frame.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1';
+      player.showModal();
+    });
+  }
+  player.addEventListener('close', () => frame.removeAttribute('src'));
+</script>
+</body>
+</html>

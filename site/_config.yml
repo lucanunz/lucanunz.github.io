@@ -1,0 +1,11 @@
+timezone: Asia/Tokyo
+collections:
+  news:
+    output: true
+    permalink: /news/:path/
+defaults:
+  - scope:
+      type: news
+    values:
+      layout: redirect
+      target: /#news
