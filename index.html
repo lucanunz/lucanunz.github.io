@@ -1,13 +1,241 @@
-<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Luca Nunziante </title> <meta name="author" content="Luca Nunziante"> <meta name="description" content="Robot learning researcher working on Vision-Language-Action (VLA) models and imitation/reinforcement learning for robot manipulation. "> <meta name="keywords" content="robot learning, robotics, imitation learning, reinforcement learning, vision-language-action, manipulation, Luca Nunziante"> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
-  :root {
-    --max-content-width: 930px;
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Luca Nunziante</title>
+  <meta name="description" content="Luca Nunziante, robot learning researcher at Araya Inc. in Tokyo. News, publications, and robot manipulation demos.">
+  <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+<main class="page">
+<header class="bio">
+  <div class="bio-text">
+    <h1 class="name">Luca Nunziante</h1>
+    <p>I am a robot learning researcher at <a href="https://www.araya.org/en/">Araya Inc.</a> in Tokyo, Japan. I work on vision-language-action models and imitation and reinforcement learning for robot manipulation.</p>
+    <p>Previously, I was a visiting research student at <a href="https://www.tohoku.ac.jp/en/">Tohoku University</a>, working on compliant control and model predictive control for robotic assembly in space applications. I received my MSc in Artificial Intelligence and Robotics from <a href="https://www.uniroma1.it/en">Sapienza University of Rome</a> with the highest grade.</p>
+    <p class="bio-links"><a href="mailto:luca.nunziante1999@gmail.com">Email</a> &nbsp;/&nbsp; <a href="data/cv.pdf">CV</a> &nbsp;/&nbsp; <a href="https://scholar.google.com/citations?user=0XjgMocAAAAJ">Scholar</a> &nbsp;/&nbsp; <a href="https://github.com/lucanunz">GitHub</a> &nbsp;/&nbsp; <a href="https://www.linkedin.com/in/luca-nunziante/">LinkedIn</a> &nbsp;/&nbsp; <a href="https://x.com/lucanunz">X</a></p>
+  </div>
+  <div class="bio-photo">
+    <img src="images/luca.jpg" alt="Luca Nunziante">
+  </div>
+</header>
+<section id="news" class="section-header" aria-labelledby="news-heading">
+  <h2 id="news-heading">News</h2>
+  
+  <ol class="news-list">
+    
+      <li>
+  <time datetime="2026-12-03">Dec 3, 2026</time>
+  <div><p>Deploying zero-shot sim to real an actor for inverse kinematics learned through RL (credits to <a href="https://tinaliu0123.github.io/PolicyIK/">PolicyIK</a> which is what I am building on top of). <a href="https://x.com/lucanunz/status/2128418581939732632">X thread</a> with videos and preliminary results.</p>
+</div>
+</li>
+
+    
+      <li>
+  <time datetime="2026-10-23">Oct 23, 2026</time>
+  <div><p>Our paper <em>When One Step Is Enough: An Empirical Study of Euler Integration in Flow-Matching Policies</em> was accepted at <strong>CoRL 2026</strong> 🤖 . Link to the <a href="https://arxiv.org/abs/2610.30735">paper</a> and <a href="https://onestepflow.github.io/">website</a>. 🎉</p>
+</div>
+</li>
+
+    
+      <li>
+  <time datetime="2026-07-27">Jul 27, 2026</time>
+  <div><p>Open Source of a system for <strong>3D person detection in a robot frame</strong> 📢. <a href="https://x.com/lucanunz/status/2081687173011808756">See the X thread</a> and <a href="https://github.com/lucanunz/sam-3d-body-calibrated">github repo</a>.</p>
+</div>
+</li>
+
+    
+      <li>
+  <time datetime="2026-06-01">Jun 1, 2026</time>
+  <div><p>Our paper <em>An Augmented Reality Brain-Robot Interface for Generalist Robot Arm Manipulation</em> was accepted at <strong>IEEE RO-MAN 2026</strong> Link to the <a href="https://arxiv.org/abs/2606.16413">paper</a> and <a href="https://ar-bri-manip.github.io/">website</a>. 🎉</p>
+</div>
+</li>
+
+    
+      <li>
+  <time datetime="2026-03-10">Mar 10, 2026</time>
+  <div><p>Gave a talk titled “<strong>Toward General Purpose Embodied AI for Assistive Robotics</strong>” at the <strong>Scaling Physical AI: From Embodied Intelligence to Real-World Systems</strong> event in Tokyo. <a href="https://www.linkedin.com/posts/ikulyatin_speaker-introduction-luca-nunziante-robot-activity-7435865420059930624-VUeI?utm_source=share&amp;utm_medium=member_desktop&amp;rcm=ACoAACmzMBsBkJ8rcImBuojD0ukXYEvIC6ubsKQ">See the post</a>.</p>
+</div>
+</li>
+
+    
+  </ol>
+  
+  <details>
+    <summary>Older news</summary>
+    <ol class="news-list" start="6">
+      
+        <li>
+  <time datetime="2026-03-09">Mar 9, 2026</time>
+  <div><p>Open Source release of noise-aliased version (NA) of <strong>DSRL</strong> for π<sub>0.5</sub> VLA 🚀. <a href="https://www.linkedin.com/posts/luca-nunziante_open-source-release-dsrl-na-implementation-share-7439154118914605056-_Hqm/?utm_source=share&amp;utm_medium=member_desktop&amp;rcm=ACoAACmzMBsBkJ8rcImBuojD0ukXYEvIC6ubsKQ">See the post</a> and <a href="https://github.com/arayabrain/dsrl_pi0_na">github repo</a>.</p>
+</div>
+</li>
+
+      
+        <li>
+  <time datetime="2026-02-01">Feb 1, 2026</time>
+  <div><p>Our paper <em>Levels of shared autonomy in brain-robot interfaces</em> was published in <strong>Frontiers in Human Neuroscience</strong>. Check out the <a href="https://coopopen.github.io/">website</a> 🧠 🤖</p>
+</div>
+</li>
+
+      
+        <li>
+  <time datetime="2025-12-08">Dec 8, 2025</time>
+  <div><p><strong>Invited Speaker</strong> at the workshop <a href="https://gaijingeek.github.io/2025ArKaiROSworkshop/">The Extended Self: Agency and Trust in Robotic Avatars</a> at the <em>2025 Robotic Computing and Communication Conference</em></p>
+</div>
+</li>
+
+      
+        <li>
+  <time datetime="2025-01-20">Jan 20, 2025</time>
+  <div><p>Two papers presented at <strong>IEEE/SICE SII 2025</strong> in Munich 🤖:</p>
+
+<ul>
+  <li><em>Assembling solar panels by dual robot arms towards full autonomous lunar base construction</em></li>
+  <li><em>Improving low-cost teleoperation: Augmenting gello with force</em></li>
+</ul>
+</div>
+</li>
+
+      
+    </ol>
+  </details>
+  
+</section>
+<section id="publications" aria-labelledby="research-heading">
+  <div class="section-header">
+    <div class="research-heading">
+      <h2 id="research-heading">Publications</h2>
+      <label class="loop-switch">
+        Loop videos
+        <input id="preview-toggle" type="checkbox" role="switch" checked>
+      </label>
+    </div>
+  </div>
+  <div class="papers">
+    <article class="paper highlighted">
+      <div class="paper-media">
+        <video width="160" height="160" autoplay muted loop playsinline
+               aria-label="Robot manipulating a spoon and drawer" poster="images/previews/flow.jpg"
+               src="images/previews/flow.webm"></video>
+      </div>
+      <div class="paper-info">
+        <a href="https://onestepflow.github.io/"><strong>When One Step Is Enough: An Empirical Study of Euler Integration in Flow-Matching Policies</strong></a><br>
+        Shivakanth Sujit†, <strong>Luca Nunziante†</strong>, Rousslan Fernand Julien Dossa, Kai Arulkumaran<br>
+        <em>Conference on Robot Learning</em>, 2026<br>
+        <a href="https://onestepflow.github.io/">project page</a>
+      </div>
+    </article>
+    <article class="paper">
+      <div class="paper-media">
+        <video width="160" height="160" autoplay muted loop playsinline
+               aria-label="Brain-controlled robot opening the oven, placing a plate inside, and closing the door" poster="images/previews/ar.jpg"
+               src="images/previews/ar.webm"></video>
+      </div>
+      <div class="paper-info">
+        <a href="https://ar-bri-manip.github.io/"><strong>An Augmented Reality Brain-Robot Interface for Generalist Robot Arm Manipulation</strong></a><br>
+        Shangkai Zhang, Rousslan Fernand Julien Dossa, <strong>Luca Nunziante</strong>, Marina Di Vincenzo, Kai Arulkumaran<br>
+        <em>IEEE RO-MAN</em>, 2026<br>
+        <a href="https://ar-bri-manip.github.io/">project page</a>
+      </div>
+    </article>
+    <article class="paper">
+      <div class="paper-media">
+        <video width="160" height="160" autoplay muted loop playsinline
+               aria-label="Assisted teleoperation with directional arrows in the robot navigation view" poster="images/previews/coop.jpg"
+               src="images/previews/coop.webm"></video>
+      </div>
+      <div class="paper-info">
+        <a href="https://coopopen.github.io/"><strong>Levels of shared autonomy in brain-robot interfaces: enabling multi-robot multi-human collaboration for activities of daily living</strong></a><br>
+        Hannah Douglas†, Marina Di Vincenzo†, Rousslan Fernand Julien Dossa†, <strong>Luca Nunziante†</strong>, Shivakanth Sujit†, Kai Arulkumaran<br>
+        <em>Frontiers in Human Neuroscience</em>, 2025<br>
+        <a href="https://coopopen.github.io/">project page</a>
+      </div>
+    </article>
+    <article class="paper">
+      <div class="paper-media">
+        <video width="160" height="160" autoplay muted loop playsinline
+               aria-label="Two robot arms lifting solar panels" poster="images/previews/solar.jpg"
+               src="images/previews/solar.webm"></video>
+      </div>
+      <div class="paper-info">
+        <strong>Assembling solar panels by dual robot arms towards full autonomous lunar base construction</strong><br>
+        <strong>Luca Nunziante</strong>, Kentaro Uno, Gustavo H Diaz, Shreya Santra, Alessandro De Luca, Kazuya Yoshida<br>
+        <em>IEEE/SICE SII</em>, 2025<br>
+        <a class="video-link" href="https://www.youtube.com/watch?v=ZQTdP5nwqpQ">video</a>
+      </div>
+    </article>
+    <article class="paper">
+      <div class="paper-media">
+        <a href="https://arxiv.org/abs/2507.13602">
+          <img src="images/previews/gello.jpg" alt="GELLO teleoperation setup (paper)">
+        </a>
+      </div>
+      <div class="paper-info">
+        <strong>Improving low-cost teleoperation: Augmenting gello with force</strong><br>
+        Shivakanth Sujit†, <strong>Luca Nunziante†</strong>, Dan Ogawa Lillrank, Rousslan Fernand Julien Dossa, Kai Arulkumaran<br>
+        <em>IEEE/SICE SII</em>, 2025
+      </div>
+    </article>
+    <article class="paper">
+      <div class="paper-media">
+        <video width="160" height="160" autoplay muted loop playsinline
+               aria-label="Robot collision detection simulation" poster="images/previews/collision.jpg"
+               src="images/previews/collision.webm"></video>
+      </div>
+      <div class="paper-info">
+        <strong>Energy-based Residual for Collision Detection Using a Velocity Observer</strong><br>
+        G. Gravina†, <strong>Luca Nunziante†</strong>, A. De Luca<br>
+        <em>I-RIM</em>, 2024<br>
+        <a class="video-link" href="https://www.youtube.com/watch?v=v73nNGPyUYQ">video</a>
+      </div>
+    </article>
+  </div>
+  <p class="section-header">† Equal contribution.</p>
+</section>
+<footer class="site-footer">Design based on <a href="https://jonbarron.info/">Jon Barron's website</a>.</footer>
+</main>
+<dialog id="player" aria-label="Paper video">
+  <form method="dialog"><button>Close</button></form>
+  <iframe title="Paper video" allow="autoplay; fullscreen"></iframe>
+</dialog>
+<script>
+  const previewToggle = document.querySelector('#preview-toggle');
+  const previews = document.querySelectorAll('.paper-media video');
+
+  function updatePreviews() {
+    const playing = previewToggle.checked;
+    for (const video of previews) {
+      video.autoplay = playing;
+      if (playing) {
+        video.play().catch(() => {
+          if ([...previews].every(clip => clip.paused)) {
+            previewToggle.checked = false;
+          }
+        });
+      } else {
+        video.pause();
+      }
+    }
   }
-</style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="/assets/img/favicon.png?v=6bfb03565ae3a5bd01633304d42e0326"> <link rel="stylesheet" href="/assets/css/main.css?v=f0b101217084a90093badfe99ff9a7d1"> <link rel="canonical" href="https://lucanunz.github.io/"> <script src="/assets/js/theme.js?v=7af685e2ba20b37fef545c97b8064050"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
-    initTheme();
-  </script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item active"> <a class="nav-link" href="/">about <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/publications/">publications </a> </li> <li class="nav-item "> <a class="nav-link" href="/repositories/">repositories </a> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title"> Luca Nunziante </h1> <p class="desc">Robot Learning Researcher at <a href="https://www.araya.org/en/" rel="external nofollow noopener" target="_blank">Araya Inc.</a>, Tokyo, Japan.</p> </header> <article> <div class="profile float-right"> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/prof_pic-480.webp 480w,/assets/img/prof_pic-800.webp 800w,/assets/img/prof_pic-1400.webp 1400w," type="image/webp" sizes="(min-width: 930px) 270.0px, (min-width: 576px) 30vw, 95vw"> <img src="/assets/img/prof_pic.jpg?v=be40d1a58fa91d77b93cbadcba7dbf07" class="img-fluid z-depth-1 rounded" width="100%" height="auto" alt="prof_pic.jpg" loading="eager" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </source></picture> </figure> <div class="more-info"> <p>Araya Inc.</p> <p>Tokyo, Japan</p> </div> </div> <div class="clearfix"> <p>Working on Vision-Language-Action (VLA) models and imitation/reinforcement learning for robot manipulation.</p> <p>Former visiting research student at <a href="https://www.tohoku.ac.jp/en/" rel="external nofollow noopener" target="_blank">Tohoku University</a>, where I worked on compliant control and Model Predictive Control for robotic assembly in space applications.</p> <p>MSc in Artificial Intelligence and Robotics from <a href="https://www.uniroma1.it/en" rel="external nofollow noopener" target="_blank">Sapienza University of Rome</a> with highest grade.</p> </div> <h2> <a href="/news/" style="color: inherit">news</a> </h2> <div class="news"> <div class="table-responsive" style="max-height: 60vw"> <table class="table table-sm table-borderless"> <tr> <th scope="row" style="width: 20%">Dec 03, 2026</th> <td> Deploying zero-shot sim to real an actor for inverse kinematics learned through RL (credits to <a href="https://tinaliu0123.github.io/PolicyIK/" rel="external nofollow noopener" target="_blank">PolicyIK</a> which is what I am building on top of). My <a href="https://x.com/lucanunz/status/2128418581939732632" rel="external nofollow noopener" target="_blank">X thread</a> with videos and preliminary results. </td> </tr> <tr> <th scope="row" style="width: 20%">Oct 23, 2026</th> <td> Our paper <em>When One Step Is Enough: An Empirical Study of Euler Integration in Flow-Matching Policies</em> was accepted at <strong>CoRL 2026</strong> 🤖 . Link to the <a href="https://arxiv.org/abs/2610.30735" rel="external nofollow noopener" target="_blank">paper</a> and <a href="https://onestepflow.github.io/" rel="external nofollow noopener" target="_blank">website</a>. <img class="emoji" title=":tada:" alt=":tada:" src="https://github.githubassets.com/images/icons/emoji/unicode/1f389.png" height="20" width="20"> </td> </tr> <tr> <th scope="row" style="width: 20%">Jul 27, 2026</th> <td> Open Source of a system for <strong>3D person detection in a robot frame</strong> 📢. <a href="https://x.com/lucanunz/status/2081687173011808756" rel="external nofollow noopener" target="_blank">See the X thread</a> and <a href="https://github.com/lucanunz/sam-3d-body-calibrated" rel="external nofollow noopener" target="_blank">github repo</a>. </td> </tr> <tr> <th scope="row" style="width: 20%">Jun 01, 2026</th> <td> Our paper <em>An Augmented Reality Brain-Robot Interface for Generalist Robot Arm Manipulation</em> was accepted at <strong>IEEE RO-MAN 2026</strong> Link to the <a href="https://arxiv.org/abs/2606.16413" rel="external nofollow noopener" target="_blank">paper</a> and <a href="https://ar-bri-manip.github.io/" rel="external nofollow noopener" target="_blank">website</a>. <img class="emoji" title=":tada:" alt=":tada:" src="https://github.githubassets.com/images/icons/emoji/unicode/1f389.png" height="20" width="20"> </td> </tr> <tr> <th scope="row" style="width: 20%">Mar 10, 2026</th> <td> Gave a talk titled “<strong>Toward General Purpose Embodied AI for Assistive Robotics</strong>” at the <strong>Scaling Physical AI: From Embodied Intelligence to Real-World Systems</strong> event in Tokyo. <a href="https://www.linkedin.com/posts/ikulyatin_speaker-introduction-luca-nunziante-robot-activity-7435865420059930624-VUeI?utm_source=share&amp;utm_medium=member_desktop&amp;rcm=ACoAACmzMBsBkJ8rcImBuojD0ukXYEvIC6ubsKQ" rel="external nofollow noopener" target="_blank">See the post</a>. </td> </tr> </table> </div> </div> <h2> <a href="/publications/" style="color: inherit">selected publications</a> </h2> <div class="publications"> <ol class="bibliography"> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">CoRL</abbr> </div> <div id="sujit2026when" class="col-sm-8"> <div class="title">When One Step Is Enough: An Empirical Study of Euler Integration in Flow-Matching Policies</div> <div class="author"> Shivakanth Sujit<sup>†</sup>, <em>Luca Nunziante<sup>†</sup></em>, Rousslan Fernand Julien Dossa, and Kai Arulkumaran </div> <div class="periodical"> <em>In Conference on Robot Learning</em>, 2026 </div> <div class="periodical"> </div> <div class="links"> <a href="https://onestepflow.github.io/" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Website</a> </div> </div> </div> </li> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">RO-MAN</abbr> </div> <div id="zhang2026ar" class="col-sm-8"> <div class="title">An Augmented Reality Brain-Robot Interface for Generalist Robot Arm Manipulation</div> <div class="author"> Shangkai Zhang, Rousslan Fernand Julien Dossa, <em>Luca Nunziante</em>, Marina Di Vincenzo, and Kai Arulkumaran </div> <div class="periodical"> <em>In 2026 IEEE International Conference on Robot and Human Interactive Communication (RO-MAN)</em>, 2026 </div> <div class="periodical"> Accepted </div> <div class="links"> <a href="https://ar-bri-manip.github.io/" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Website</a> </div> </div> </div> </li> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">Frontiers</abbr> </div> <div id="douglas2025levels" class="col-sm-8"> <div class="title">Levels of shared autonomy in brain-robot interfaces: enabling multi-robot multi-human collaboration for activities of daily living</div> <div class="author"> Hannah Douglas<sup>†</sup>, Marina Di Vincenzo<sup>†</sup>, Rousslan Fernand Julien Dossa<sup>†</sup>, <em>Luca Nunziante<sup>†</sup></em>, Shivakanth Sujit<sup>†</sup>, and Kai Arulkumaran </div> <div class="periodical"> <em>Frontiers in Human Neuroscience</em>, 2025 </div> <div class="periodical"> </div> <div class="links"> <a href="https://coopopen.github.io/" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Website</a> </div> </div> </div> </li> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">SII</abbr> </div> <div id="nunziante2025assembling" class="col-sm-8"> <div class="title">Assembling solar panels by dual robot arms towards full autonomous lunar base construction</div> <div class="author"> <em>Luca Nunziante</em>, Kentaro Uno, Gustavo H Diaz, Shreya Santra, Alessandro De Luca, and Kazuya Yoshida </div> <div class="periodical"> <em>In 2025 IEEE/SICE International Symposium on System Integration (SII)</em>, 2025 </div> <div class="periodical"> </div> <div class="links"> <a href="https://www.youtube.com/watch?v=ZQTdP5nwqpQ" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Video</a> </div> </div> </div> </li> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">SII</abbr> </div> <div id="sujit2025improving" class="col-sm-8"> <div class="title">Improving low-cost teleoperation: Augmenting gello with force</div> <div class="author"> Shivakanth Sujit<sup>†</sup>, <em>Luca Nunziante<sup>†</sup></em>, Dan Ogawa Lillrank, Rousslan Fernand Julien Dossa, and Kai Arulkumaran </div> <div class="periodical"> <em>In 2025 IEEE/SICE International Symposium on System Integration (SII)</em>, 2025 </div> <div class="periodical"> </div> <div class="links"> </div> </div> </div> </li> </ol> </div> <div class="social"> <div class="contact-icons"> <a href="mailto:luca.nunziante1999@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a> <a href="https://github.com/lucanunz" title="Github username" rel="external nofollow noopener" target="_blank"><i class="fa-brands fa-github"></i></a> <a href="https://www.linkedin.com/in/luca-nunziante" title="Linkedin username" rel="external nofollow noopener" target="_blank"><i class="fa-brands fa-linkedin"></i></a> <a href="https://scholar.google.com/citations?user=0XjgMocAAAAJ" title="Scholar userid" rel="external nofollow noopener" target="_blank"><i class="ai ai-google-scholar"></i></a> <a href="https://twitter.com/lucanunz" title="X username" rel="external nofollow noopener" target="_blank"><i class="fa-brands fa-x-twitter"></i></a> </div> <div class="contact-note">Feel free to reach out by email — that's the best way to get in touch. </div> </div> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Luca Nunziante. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. </div> </footer> <script>
-  window.alFolio = {
-    compatBootstrap: false
-  };
-</script> <script src="/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script> <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script> <script defer src="/assets/js/masonry.js?v=e49affc7bd2646f6acdad1dbe02c2359" type="text/javascript"></script> <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI=" crossorigin="anonymous"></script> <script src="/assets/al_math/js/mathjax-setup.js"></script> <script defer src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6" crossorigin="anonymous"></script> <script src="/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script src="/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script> <script async src="https://badge.dimensions.ai/badge.js"></script> <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script> <script defer src="/assets/al_img_tools/js/zoom.js"></script> <script defer src="/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
-    addBackToTop();
-  </script> </body> </html>
+
+  previewToggle.checked = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+  updatePreviews();
+  previewToggle.addEventListener('change', updatePreviews);
+
+  const player = document.querySelector('#player');
+  const frame = player.querySelector('iframe');
+  for (const link of document.querySelectorAll('.video-link')) {
+    link.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      const id = new URL(link.href).searchParams.get('v');
+      frame.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1';
+      player.showModal();
+    });
+  }
+  player.addEventListener('close', () => frame.removeAttribute('src'));
+</script>
+</body>
+</html>
